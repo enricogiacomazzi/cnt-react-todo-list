@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "fare la spesa",
+      "done": true
+    },
+    {
+      "id": "f09a",
+      "text": "studiare Angular",
+      "done": true
+    },
+    {
+      "id": "f66d",
+      "text": "studiare React",
+      "done": false
+    }
+  ]
+}
