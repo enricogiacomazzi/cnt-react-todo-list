@@ -9,21 +9,21 @@ export const useTodo = () => {
     const [error, setError] = useState<boolean>(false);
     const [loading, setLoading] = useState<boolean>(false);
 
-    useEffect(() => {
-        setLoading(true);
-        getTodos()
-            .then(data => {
-                setTodos(data);
-                setError(false);
-            })
-            .catch(() => {
-                setTodos([]);
-                setError(true);
-            })
-            .finally(() => {
-                setLoading(false);
-            });
-    }, []);
+    // useEffect(() => {
+    //     setLoading(true);
+    //     getTodos()
+    //         .then(data => {
+    //             setTodos(data);
+    //             setError(false);
+    //         })
+    //         .catch(() => {
+    //             setTodos([]);
+    //             setError(true);
+    //         })
+    //         .finally(() => {
+    //             setLoading(false);
+    //         });
+    // }, []);
 
     const add = async (text: string) => {
         const added = await addTodo({text, done: false});

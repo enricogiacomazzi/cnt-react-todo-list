@@ -6,13 +6,18 @@
       "done": true
     },
     {
-      "id": "f09a",
-      "text": "studiare Angular",
-      "done": true
-    },
-    {
       "id": "f66d",
       "text": "studiare React",
+      "done": false
+    },
+    {
+      "id": "b78d",
+      "text": "comprare il pandoro",
+      "done": false
+    },
+    {
+      "id": "6ec9",
+      "text": "pisciare il cane",
       "done": false
     }
   ]
