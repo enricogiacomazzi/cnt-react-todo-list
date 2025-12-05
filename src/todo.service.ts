@@ -11,7 +11,7 @@ const delay = (time: number) => new Promise<void>(r => {
 
 export const getTodos = async () => {
     const res = await axios.get<TodoModel[]>(baseUrl);
-    // await delay(2000);
+    await delay(2000);
     return res.data;
 }
 

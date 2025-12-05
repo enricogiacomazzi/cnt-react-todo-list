@@ -7,6 +7,7 @@ import { TodoList } from './components/todo-list/TodoList';
 import { useTodo } from './useTodo';
 import { editTodo, getTodos } from './todo.service';
 import type { TodoModel } from './models/todo.model';
+import { Increment } from './components/Increment';
 
 
 function App() {
@@ -20,8 +21,9 @@ function App() {
       client.setQueryData<TodoModel[]>(['todos'], (state) => (state ?? []).map(t => t.id === edited.id ? edited : t))
     }
   })
-  
+
   const {addTodo, deleteTodo} = useTodo();
+
 
   if(isLoading) {
     return <Loader />
@@ -35,6 +37,7 @@ function App() {
     <>
         <TodoList todos={data!} toggleTodo={toggleTodo} deleteTodo={deleteTodo} />
         <AddTodo addTodo={addTodo} />
+        <Increment />
     </>
   )
 }
